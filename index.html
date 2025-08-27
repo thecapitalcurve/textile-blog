@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pakistan's Textile Sector: A New Economic Reality</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style/styles.css" />
+  </head>
+  <body>
+    <script src="/js/script.js" defer></script>
+    <header class="bg-[#001219] text-white shadow-lg">
+      <div class="container mx-auto px-6 py-8">
+        <h1 class="text-4xl md:text-5xl font-extrabold text-center text-white">
+          Pakistan's Textile Crossroads
+        </h1>
+        <p class="text-center text-lg text-gray-300 mt-2 max-w-4xl mx-auto">
+          An interactive analysis of the new US tariff landscape and the urgent
+          need for domestic reform.
+        </p>
+      </div>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8">
+      <section class="text-center mb-16">
+        <h2 class="text-3xl font-bold text-[#005f73] mb-4">
+          A Fragile Opportunity
+        </h2>
+        <p class="max-w-4xl mx-auto text-gray-700 text-lg">
+          A new US reciprocal tariff framework has reshaped global textile
+          trade. For Pakistan, a negotiated 19% tariff creates a massive
+          31-point advantage over rival India (50% tariff). This presents a
+          fleeting, monumental opportunity for Pakistan's most vital export
+          sector, but only if deep-seated domestic crises are urgently
+          addressed.
+        </p>
+      </section>
+
+      <section id="kpis" class="mb-16">
+        <h3 class="text-2xl font-bold text-center text-[#005f73] mb-8">
+          The Economic Engine of a Nation
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="kpi-card">
+            <div class="kpi-value">60%+</div>
+            <div class="kpi-label">Share of Total National Exports</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">8.5%</div>
+            <div class="kpi-label">Contribution to GDP</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">$25B</div>
+            <div class="kpi-label">Total Installed Capacity</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">15M+</div>
+            <div class="kpi-label">People Directly Employed</div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="tariff-comparison"
+        class="mb-16 bg-white rounded-lg shadow-xl p-6 md:p-8"
+      >
+        <h3 class="text-2xl font-bold text-center text-[#005f73] mb-2">
+          The Great Tariff Reset
+        </h3>
+        <p class="text-center text-gray-600 mb-8 max-w-3xl mx-auto">
+          The new US tariff structure creates a significant competitive
+          advantage for Pakistan over its chief rival, India, while placing it
+          on nearly equal footing with Bangladesh and Vietnam. This tariff
+          differential is the key strategic opportunity.
+        </p>
+        <div class="chart-container">
+          <canvas id="tariffChart"></canvas>
+        </div>
+      </section>
+
+      <section
+        id="landed-cost"
+        class="mb-16 bg-white rounded-lg shadow-xl p-6 md:p-8"
+      >
+        <h3 class="text-2xl font-bold text-center text-[#005f73] mb-2">
+          The Landed Cost Imperative: Why Tariffs Matter
+        </h3>
+        <p class="text-center text-gray-600 mb-8 max-w-3xl mx-auto">
+          For a US buyer, the final "landed cost" is what counts. Below, we
+          compare three key textile product categories. This analysis shows how
+          tariff differences create sharp cost advantages for Pakistan relative
+          to India and Bangladesh.
+        </p>
+
+        <!-- T-Shirts -->
+        <div class="mb-10">
+          <h4 class="text-xl font-semibold text-center text-[#005f73] mb-4">
+            Cotton T-Shirts
+          </h4>
+          <div class="overflow-x-auto">
+            <table class="min-w-full text-center border border-gray-200">
+              <thead class="bg-gray-100">
+                <tr>
+                  <th class="p-3">Component</th>
+                  <th class="p-3 text-[#0a9396]">Pakistan</th>
+                  <th class="p-3 text-[#ee9b00]">India</th>
+                  <th class="p-3 text-[#94d2bd]">Bangladesh</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gray-200">
+                <tr>
+                  <td class="p-3 font-medium">FOB Product Cost</td>
+                  <td>$9.50</td>
+                  <td>$9.20</td>
+                  <td>$8.50</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-medium">Shipping & Overhead</td>
+                  <td>$1.80</td>
+                  <td>$1.60</td>
+                  <td>$2.00</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-medium">US Tariff Rate</td>
+                  <td>19%</td>
+                  <td>30%</td>
+                  <td>0%</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-medium">Tariff Cost</td>
+                  <td>$1.81</td>
+                  <td>$2.76</td>
+                  <td>$0.00</td>
+                </tr>
+              </tbody>
+              <tfoot class="bg-[#001219] text-white">
+                <tr>
+                  <td class="p-3 font-extrabold">Total Landed Cost</td>
+                  <td class="p-3 font-extrabold text-xl">$13.11</td>
+                  <td class="p-3 font-extrabold text-xl">$13.56</td>
+                  <td class="p-3 font-extrabold text-xl">$10.50</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </div>
+
+        <!-- Denim Jeans -->
+        <div class="mb-10">
+          <h4 class="text-xl font-semibold text-center text-[#005f73] mb-4">
+            Denim Jeans
+          </h4>
+          <div class="overflow-x-auto">
+            <table class="min-w-full text-center border border-gray-200">
+              <thead class="bg-gray-100">
+                <tr>
+                  <th class="p-3">Component</th>
+                  <th class="p-3 text-[#0a9396]">Pakistan</th>
+                  <th class="p-3 text-[#ee9b00]">India</th>
+                  <th class="p-3 text-[#94d2bd]">Bangladesh</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gray-200">
+                <tr>
+                  <td class="p-3 font-medium">FOB Product Cost</td>
+                  <td>$14.50</td>
+                  <td>$14.00</td>
+                  <td>$13.20</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-medium">Shipping & Overhead</td>
+                  <td>$2.20</td>
+                  <td>$1.90</td>
+                  <td>$2.40</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-medium">US Tariff Rate</td>
+                  <td>19%</td>
+                  <td>32%</td>
+                  <td>0%</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-medium">Tariff Cost</td>
+                  <td>$2.76</td>
+                  <td>$4.48</td>
+                  <td>$0.00</td>
+                </tr>
+              </tbody>
+              <tfoot class="bg-[#001219] text-white">
+                <tr>
+                  <td class="p-3 font-extrabold">Total Landed Cost</td>
+                  <td class="p-3 font-extrabold text-xl">$19.46</td>
+                  <td class="p-3 font-extrabold text-xl">$20.38</td>
+                  <td class="p-3 font-extrabold text-xl">$15.60</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </div>
+
+        <!-- Home Textiles -->
+        <div>
+          <h4 class="text-xl font-semibold text-center text-[#005f73] mb-4">
+            Home Textiles (Bedsheets & Towels)
+          </h4>
+          <div class="overflow-x-auto">
+            <table class="min-w-full text-center border border-gray-200">
+              <thead class="bg-gray-100">
+                <tr>
+                  <th class="p-3">Component</th>
+                  <th class="p-3 text-[#0a9396]">Pakistan</th>
+                  <th class="p-3 text-[#ee9b00]">India</th>
+                  <th class="p-3 text-[#94d2bd]">Bangladesh</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gray-200">
+                <tr>
+                  <td class="p-3 font-medium">FOB Product Cost</td>
+                  <td>$20.00</td>
+                  <td>$19.50</td>
+                  <td>$19.00</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-medium">Shipping & Overhead</td>
+                  <td>$2.80</td>
+                  <td>$2.50</td>
+                  <td>$3.00</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-medium">US Tariff Rate</td>
+                  <td>8%</td>
+                  <td>9%</td>
+                  <td>0%</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-medium">Tariff Cost</td>
+                  <td>$1.60</td>
+                  <td>$1.76</td>
+                  <td>$0.00</td>
+                </tr>
+              </tbody>
+              <tfoot class="bg-[#001219] text-white">
+                <tr>
+                  <td class="p-3 font-extrabold">Total Landed Cost</td>
+                  <td class="p-3 font-extrabold text-xl">$24.40</td>
+                  <td class="p-3 font-extrabold text-xl">$23.76</td>
+                  <td class="p-3 font-extrabold text-xl">$22.00</td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="supply-chain"
+        class="mb-16 bg-white rounded-lg shadow-xl p-6 md:p-10"
+      >
+        <h3 class="text-2xl font-bold text-center text-[#005f73] mb-4">
+          The Textile Value Chain: From Field to Fashion
+        </h3>
+        <p class="text-center text-gray-600 mb-10 max-w-3xl mx-auto">
+          The textile supply chain transforms raw cotton into high-value
+          garments through multiple stages. Each stage adds value, creates jobs,
+          and faces unique challenges. Modernizing these steps is crucial for
+          Pakistan’s competitiveness in global markets.
+        </p>
+
+        <div
+          class="flex flex-col md:flex-row items-start justify-center gap-6 md:gap-10"
+        >
+          <!-- Stage 1 -->
+          <div class="bg-[#fefae0] rounded-xl shadow-lg p-6 w-full md:w-64">
+            <div class="text-4xl mb-2">🌱</div>
+            <h4 class="font-semibold text-lg text-[#005f73]">Raw Cotton</h4>
+            <p class="text-gray-600 text-sm mt-1">Agriculture & Ginning</p>
+            <p class="font-bold text-xl text-[#9b2226] mt-2">$238</p>
+            <p class="text-sm text-gray-500 mb-2">per bale (480 lbs)</p>
+            <p class="text-gray-700 text-sm">
+              Produced by farmers, picked & ginned into bales. Pakistan is the
+              4th largest cotton producer, but suffers from low yields and
+              climate stress.
+            </p>
+          </div>
+
+          <div class="text-3xl hidden md:block">➡️</div>
+
+          <!-- Stage 2 -->
+          <div class="bg-[#e9d8a6] rounded-xl shadow-lg p-6 w-full md:w-64">
+            <div class="text-4xl mb-2">🧵</div>
+            <h4 class="font-semibold text-lg text-[#005f73]">
+              Spinning & Weaving
+            </h4>
+            <p class="text-gray-600 text-sm mt-1">Yarn & Fabric Creation</p>
+            <p class="font-bold text-xl text-[#9b2226] mt-2">~$640</p>
+            <p class="text-sm text-gray-500 mb-2">value per bale equiv.</p>
+            <p class="text-gray-700 text-sm">
+              Cotton fibers are spun into yarn, woven or knitted into grey
+              fabric. Major mills are in Punjab & Sindh. This stage adds up to
+              2.5x value over raw cotton.
+            </p>
+          </div>
+
+          <div class="text-3xl hidden md:block">➡️</div>
+
+          <!-- Stage 3 -->
+          <div class="bg-[#94d2bd] rounded-xl shadow-lg p-6 w-full md:w-64">
+            <div class="text-4xl mb-2">🎨</div>
+            <h4 class="font-semibold text-lg text-[#005f73]">
+              Processing & Dyeing
+            </h4>
+            <p class="text-gray-600 text-sm mt-1">Finishing Touches</p>
+            <p class="font-bold text-xl text-[#9b2226] mt-2">~$1,090</p>
+            <p class="text-sm text-gray-500 mb-2">value per bale equiv.</p>
+            <p class="text-gray-700 text-sm">
+              Fabric is bleached, dyed, printed & finished. This stage is energy
+              & water intensive, and environmental compliance is critical for
+              international buyers.
+            </p>
+          </div>
+
+          <div class="text-3xl hidden md:block">➡️</div>
+
+          <!-- Stage 4 -->
+          <div class="bg-[#ee9b00] rounded-xl shadow-lg p-6 w-full md:w-64">
+            <div class="text-4xl mb-2">👕</div>
+            <h4 class="font-semibold text-lg text-[#005f73]">
+              Finished Garments
+            </h4>
+            <p class="text-gray-600 text-sm mt-1">Export Ready</p>
+            <p class="font-bold text-xl text-[#9b2226] mt-2">~$1,600</p>
+            <p class="text-sm text-gray-500 mb-2">value per bale equiv.</p>
+            <p class="text-gray-700 text-sm">
+              Cutting, stitching & sewing garments like T-shirts, denim, towels
+              & bedsheets. Pakistan excels in home textiles, while Bangladesh
+              dominates apparel due to low wages.
+            </p>
+          </div>
+        </div>
+
+        <p
+          class="mt-10 text-center text-gray-700 font-medium max-w-2xl mx-auto"
+        >
+          ✅ Every <span class="font-bold text-[#9b2226]">$238</span> of raw
+          cotton transforms into about
+          <span class="font-bold text-[#005f73]">$1,600</span> worth of apparel
+          exports – a <span class="font-bold">6.7x value addition</span>. The
+          challenge is upgrading each stage for higher productivity and global
+          standards.
+        </p>
+      </section>
+
+      <section id="challenges" class="mb-16">
+        <h3 class="text-2xl font-bold text-center text-[#005f73] mb-8">
+          Internal Hurdles: Neutralizing the Advantage
+        </h3>
+        <p class="text-center text-gray-600 mb-10 max-w-3xl mx-auto">
+          Pakistan's tariff advantage could be completely erased by deep-seated
+          domestic issues that inflate production costs, deter investment, and
+          undermine reliability.
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div
+            class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-[#ee9b00]"
+          >
+            <div class="text-5xl mb-4">⚡️</div>
+            <h4 class="font-bold text-xl text-[#001219]">
+              Crippling Energy Crisis
+            </h4>
+            <p class="text-gray-700 mt-2">
+              Industrial electricity at <strong>12 cents/kWh</strong> (vs. 5-9
+              cents for rivals) and daily power cuts of up to 12 hours severely
+              inflate costs and disrupt production schedules.
+            </p>
+          </div>
+          <div
+            class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-[#ee9b00]"
+          >
+            <div class="text-5xl mb-4">💰</div>
+            <h4 class="font-bold text-xl text-[#001219]">
+              High Cost of Capital
+            </h4>
+            <p class="text-gray-700 mt-2">
+              An <strong>11.34% interest rate</strong> (vs. 4.5-5.5% for rivals)
+              stifles essential investment in modernization, technology, and
+              R&D, keeping the industry from moving up the value chain.
+            </p>
+          </div>
+          <div
+            class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-[#ee9b00]"
+          >
+            <div class="text-5xl mb-4">🌾</div>
+            <h4 class="font-bold text-xl text-[#001219]">
+              Raw Material Deficit
+            </h4>
+            <p class="text-gray-700 mt-2">
+              A <strong>30-50% decline</strong> in domestic cotton production
+              has forced a reliance on expensive imports, straining foreign
+              reserves and creating a severe liquidity crisis for mills.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="simulator"
+        class="mb-16 bg-white rounded-lg shadow-2xl p-6 md:p-8 border-t-8 border-[#005f73]"
+      >
+        <h3 class="text-2xl font-bold text-center text-[#005f73] mb-2">
+          Dynamic Economic Simulator
+        </h3>
+        <p class="text-center text-gray-600 mb-10 max-w-3xl mx-auto">
+          Adjust key policy levers to see their simulated impact on Pakistan's
+          textile economy. This tool illustrates the powerful, interconnected
+          nature of fiscal, trade, and energy policy.
+        </p>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
+          <div class="lg:col-span-1 space-y-8">
+            <div>
+              <label for="tariffRate" class="font-semibold"
+                >US Tariff on Pakistan (%)</label
+              >
+              <div class="flex items-center space-x-4">
+                <input
+                  type="range"
+                  id="tariffRate"
+                  min="5"
+                  max="50"
+                  value="19"
+                  step="1"
+                  class="w-full"
+                />
+                <span
+                  id="tariffRateValue"
+                  class="font-bold text-lg text-[#005f73] w-12 text-center"
+                  >19%</span
+                >
+              </div>
+            </div>
+            <div>
+              <label for="electricityRate" class="font-semibold"
+                >Industrial Electricity Tariff (cents/kWh)</label
+              >
+              <div class="flex items-center space-x-4">
+                <input
+                  type="range"
+                  id="electricityRate"
+                  min="5"
+                  max="15"
+                  value="12"
+                  step="0.5"
+                  class="w-full"
+                />
+                <span
+                  id="electricityRateValue"
+                  class="font-bold text-lg text-[#005f73] w-12 text-center"
+                  >12.0¢</span
+                >
+              </div>
+            </div>
+            <div>
+              <label for="interestRate" class="font-semibold"
+                >Policy Interest Rate (%)</label
+              >
+              <div class="flex items-center space-x-4">
+                <input
+                  type="range"
+                  id="interestRate"
+                  min="4"
+                  max="15"
+                  value="11.3"
+                  step="0.1"
+                  class="w-full"
+                />
+                <span
+                  id="interestRateValue"
+                  class="font-bold text-lg text-[#005f73] w-12 text-center"
+                  >11.3%</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-3 gap-6 text-center bg-gray-50 p-6 rounded-lg"
+          >
+            <div>
+              <h4
+                class="text-gray-500 font-semibold tracking-wider uppercase text-sm"
+              >
+                Total Exports
+              </h4>
+              <p
+                id="simExports"
+                class="text-4xl font-extrabold text-[#005f73] mt-2"
+              >
+                $17.89B
+              </p>
+            </div>
+            <div>
+              <h4
+                class="text-gray-500 font-semibold tracking-wider uppercase text-sm"
+              >
+                US Market Share
+              </h4>
+              <p
+                id="simMarketShare"
+                class="text-4xl font-extrabold text-[#005f73] mt-2"
+              >
+                7.80%
+              </p>
+            </div>
+            <div>
+              <h4
+                class="text-gray-500 font-semibold tracking-wider uppercase text-sm"
+              >
+                Employment
+              </h4>
+              <p
+                id="simEmployment"
+                class="text-4xl font-extrabold text-[#005f73] mt-2"
+              >
+                15.0M
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="strategy" class="bg-gray-50 rounded-lg p-6 md:p-8">
+        <h3 class="text-2xl font-bold text-center text-[#005f73] mb-8">
+          A Dual-Pronged Strategy for a Sustainable Future
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div>
+            <h4 class="text-xl font-bold text-[#00796b] mb-4 text-center">
+              Government Reforms
+            </h4>
+            <div class="space-y-4">
+              <div class="flow-step">
+                <strong>Policy & Fiscal Synchronization:</strong> Align trade
+                and tax policies. Eliminate tax disparity on domestic cotton and
+                immediately clear all pending tax refunds to inject liquidity.
+              </div>
+              <div class="flow-arrow">↓</div>
+              <div class="flow-step">
+                <strong>Energy & Finance Reform:</strong> Ensure stable,
+                affordable energy by reducing industrial tariffs to a
+                competitive 9 cents/kWh. Provide competitive credit to spur
+                modernization.
+              </div>
+              <div class="flow-arrow">↓</div>
+              <div class="flow-step">
+                <strong>Cotton Sector Revival:</strong> Implement a national
+                strategy to boost domestic cotton production through better
+                seeds, modern farming techniques, and farmer support.
+              </div>
+            </div>
+          </div>
+          <div>
+            <h4 class="text-xl font-bold text-[#00796b] mb-4 text-center">
+              Industry Initiatives
+            </h4>
+            <div class="space-y-4">
+              <div class="flow-step">
+                <strong>Strategic Investment & Modernization:</strong> Invest in
+                energy-efficient machinery to improve production, reduce waste,
+                and lower conversion costs, especially in ginning and spinning.
+              </div>
+              <div class="flow-arrow">↓</div>
+              <div class="flow-step">
+                <strong>Product & Market Diversification:</strong> Aggressively
+                shift towards high-value synthetic and blended fibers to capture
+                growing global demand beyond cotton-based products.
+              </div>
+              <div class="flow-arrow">↓</div>
+              <div class="flow-step">
+                <strong>Targeted U.S. Market Penetration:</strong> Proactively
+                market the new cost advantage to U.S. buyers, emphasizing
+                reliability and compliance with international standards to build
+                long-term partnerships.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-[#001219] mt-16 py-8">
+      <div class="container mx-auto px-6 text-center text-gray-400">
+        <p>&copy; 2025 The Capital Curve. All rights reserved.</p>
+        <p class="text-sm mt-2">
+          This infographic is based on a synthesized analysis of the new US
+          reciprocal tariff framework and its impact on Pakistan's textile
+          sector. The economic simulator is an illustrative model and not a
+          predictive forecast.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
